@@ -424,7 +424,10 @@ export default function BookingForm({ services, staff }) {
   /* ── SUCCESS STEP ── */
   if (step === 'success' || success) {
     return (
-      <section id="booking" className="bg-white py-12 px-4">
+      // <section id="booking" className="bg-white py-12 px-4">
+      //   <div className="max-w-sm mx-auto text-center">
+      //     <CheckCircle size={48} className="text-green-500 mx-auto mb-3" />
+      <section id="booking" className="bg-[#f0f0f0] py-12 px-4">
         <div className="max-w-sm mx-auto text-center">
           <CheckCircle size={48} className="text-green-500 mx-auto mb-3" />
           <h3 className="text-xl font-black text-gray-900 mb-1">Booking Confirmed!</h3>
@@ -470,7 +473,8 @@ export default function BookingForm({ services, staff }) {
 
   /* ── BOOKING FORM ── */
   return (
-    <section id="booking" className="bg-white px-4 pt-8 pb-10">
+    // <section id="booking" className="bg-white px-4 pt-8 pb-10">
+    <section id="booking" className="bg-[#f0f0f0] px-4 pt-8 pb-10">
       <div className="max-w-lg mx-auto">
         <h2 className="text-2xl font-black text-gray-900 mb-1">Book Appointment</h2>
         <p className="text-gray-400 text-sm mb-6">Fill in your details to reserve your slot</p>
